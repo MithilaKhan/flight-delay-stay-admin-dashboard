@@ -9,7 +9,7 @@ import { useGetNotificationQuery } from '../../redux/apiSlices/notificationSlice
 const { Header } = Layout;
 
 const HeaderDashboard = () => {
-    const user = useContext(UserContext);
+    const user:any = useContext(UserContext);
     const socket = useMemo(()=>io(imageUrl),[])
     const {data,refetch}=useGetNotificationQuery({})
     const [isShow, setIsShow] = useState(true);
